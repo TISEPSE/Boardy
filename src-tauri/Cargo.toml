@@ -20,7 +20,7 @@ tauri = { version = "2", features = ["protocol-asset"] }
 tauri-plugin-sql = { version = "2", features = ["sqlite"] }
 # Accès direct à sqlx pour les transactions : le plugin ci-dessus n'expose
 # que des instructions unitaires sur un pool multi-connexions (cf. src/db.rs).
-sqlx = { version = "0.8", default-features = false, features = ["sqlite", "runtime-tokio", "json"] }
+sqlx = { version = "0.9", default-features = false, features = ["sqlite", "runtime-tokio", "json"] }
 tauri-plugin-fs = "2"
 tauri-plugin-dialog = "2"
 serde = { version = "1", features = ["derive"] }
